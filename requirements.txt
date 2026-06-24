@@ -1,0 +1,6 @@
+import requests==2.31.0
+import python-telegram-bot==20.7
+import time
+import sys
+import concurrent.futures
+from datetime import datetime, timezone, timedelta
